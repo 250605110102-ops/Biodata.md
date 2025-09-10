@@ -1,0 +1,17 @@
+public class Teh {
+    public static void main(String[] args) {
+        // Inisialisasi isi gelas
+        String gelasA = "Teh";
+        String gelasB = "Kopi";
+        System.out.println("Sebelum ditukar:");
+        System.out.println("Gelas A berisi: " + gelasA);
+        System.out.println("Gelas B berisi: " + gelasB);
+        // Proses menukar isi gelas menggunakan variabel sementara
+        String temp = gelasA;
+        gelasA = gelasB;
+        gelasB = temp;
+        System.out.println("\nSetelah ditukar:");
+        System.out.println("Gelas A berisi: " + gelasA);
+        System.out.println("Gelas B berisi: " + gelasB);
+    }
+}
